@@ -88,7 +88,7 @@ KIO::ThumbnailResult DDSCreator::create(const KIO::ThumbnailRequest &request) {
 	texconv(sizeof(convargs) / sizeof(convargs[0]), convargs);
 
 	// fill the QImage
-	QImage img(file_png_dir.path()+QLatin1Char('/')+file_dds.baseName()+QStringLiteral(".png"));
+	QImage img(file_png_dir.path()+QLatin1Char('/')+file_dds.completeBaseName()+QStringLiteral(".png"));
 
 	return KIO::ThumbnailResult::pass(img);
 }
